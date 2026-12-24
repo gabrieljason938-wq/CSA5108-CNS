@@ -1,0 +1,438 @@
+{
+ "length": 652,
+ "plain": "PATIENTIDTWENTYTHOUSANDFOURHUNDREDANDEIGHTYONEDIAGNOSISTHEPA",
+ "mono_key": "ORZXQSGFVPUBHECWIATDYMKLJN",
+ "cipher": {
+  "Caesar": "WHAPLUAPKADLUAFAOVBZHUKMVBYOBUKYLKHUKLPNOAFVULKPHNUVZPZAOLWH",
+  "Monoalphabetic": "WODVQEDVXDKQEDJDFCYTOEXSCYAFYEXAQXOEXQVGFDJCEQXVOGECTVTDFQWO",
+  "Vigenere": "WETTXUAMDEPLUXYEAVBWAYWMVYRSNUKVEOTUKIIRAAFSNPWPHKNZLPZXHPIH",
+  "Columnar": "PTNUODDYASTAEIYTTRUSIXIRHMYVSRUOPRLEEORAOOWTTCSRONUVIHCNDADN"
+ },
+ "spaces": {
+  "Caesar": [
+   "26",
+   4.7
+  ],
+  "Monoalphabetic": [
+   "4.033e+26",
+   88.4
+  ],
+  "Vigenere (length 8)": [
+   "2.088e+11",
+   37.6
+  ],
+  "Columnar (width 8)": [
+   "40320",
+   15.3
+  ]
+ },
+ "ic": {
+  "plain": 0.0666,
+  "Caesar": 0.0666,
+  "Monoalphabetic": 0.0666,
+  "Vigenere": 0.0467,
+  "Columnar": 0.0666
+ },
+ "caesar_break": {
+  "key": 7,
+  "accuracy": 100.0
+ },
+ "vig_break": {
+  "kasiski": [
+   [
+    3,
+    47
+   ],
+   [
+    6,
+    46
+   ],
+   [
+    4,
+    26
+   ],
+   [
+    12,
+    25
+   ]
+  ],
+  "length": 6,
+  "key": "HEALTH",
+  "accuracy": 100.0,
+  "avg_ic": {
+   "1": 0.0467,
+   "2": 0.049,
+   "3": 0.0542,
+   "4": 0.0482,
+   "5": 0.0469,
+   "6": 0.066,
+   "7": 0.0468,
+   "8": 0.0482,
+   "9": 0.0546,
+   "10": 0.0474,
+   "11": 0.047,
+   "12": 0.0644
+  }
+ },
+ "mono_break": {
+  "accuracy": 100.0,
+  "sample": "PATIENTIDTWENTYTHOUSANDFOURHUNDREDANDEIGHTYONEDIAGNOSISTHEPA"
+ },
+ "col_break": {
+  "key": "AECFDB",
+  "accuracy": 100.0,
+  "sample": "PATIENTIDTWENTYTHOUSANDFOURHUNDREDANDEIGHTYONEDIAGNOSISTHEPA"
+ },
+ "crib": "HEALTHHEA",
+ "hill": {
+  "K": [
+   [
+    16,
+    22,
+    33
+   ],
+   [
+    1,
+    29,
+    15
+   ],
+   [
+    3,
+    10,
+    7
+   ]
+  ],
+  "det": -857,
+  "det36": 7,
+  "detinv": 31,
+  "Kinv": [
+   [
+    23,
+    20,
+    3
+   ],
+   [
+    26,
+    7,
+    27
+   ],
+   [
+    25,
+    2,
+    22
+   ]
+  ],
+  "identity": [
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    1
+   ]
+  ],
+  "examples": {
+   "PT-20481": [
+    "PT20481XX",
+    "8O9CCEF5E"
+   ],
+   "AMOX 500MG": [
+    "AMOX500MG",
+    "GSCAQVO6Y"
+   ]
+  },
+  "blocks": [
+   "PAT",
+   "IEN",
+   "PT2"
+  ],
+  "cblocks": [
+   "DM8",
+   "75L",
+   "8O9"
+  ],
+  "P": [
+   [
+    15,
+    8,
+    15
+   ],
+   [
+    0,
+    4,
+    19
+   ],
+   [
+    19,
+    13,
+    28
+   ]
+  ],
+  "recovered": [
+   [
+    16,
+    22,
+    33
+   ],
+   [
+    1,
+    29,
+    15
+   ],
+   [
+    3,
+    10,
+    7
+   ]
+  ],
+  "tried": 2,
+  "space": "1.902e+13",
+  "bits": 44.1
+ },
+ "integrity": {
+  "rows": [
+   "PT20481|HB      |0131...",
+   "PT20482|WBC     |0059...",
+   "PT20483|GLUCOSE |0171...",
+   "PT20484|UREA    |0035...",
+   "PT20485|SODIUM  |0131...",
+   "PT20486|K       |0036...",
+   "PT20487|HB      |0158...",
+   "PT20488|WBC     |0052...",
+   "PT20489|GLUCOSE |0163...",
+   "PT20490|UREA    |0033...",
+   "PT20491|SODIUM  |0131...",
+   "PT20492|K       |0050...",
+   "PT20493|HB      |0117...",
+   "PT20494|WBC     |0044...",
+   "PT20495|GLUCOSE |0092...",
+   "PT20496|UREA    |0028...",
+   "PT20497|SODIUM  |0143...",
+   "PT20498|K       |0036...",
+   "PT20499|HB      |0120...",
+   "PT20500|WBC     |0051...",
+   "PT20501|GLUCOSE |0211...",
+   "PT20502|UREA    |0028...",
+   "PT20503|SODIUM  |0131...",
+   "PT20504|K       |0052..."
+  ],
+  "cipher": "TH .8 52L|.4 50D0P| .4 1TW .8O62R|.1M10 0P| .4 0TG .9 22O|.8 60 0P| .5C2",
+  "cell": [
+   "PT20483|GLUCOSE |0171...",
+   "PT20483|GLUCOSE |0176...",
+   false
+  ],
+  "swap": [
+   "PT20481|HB      |0131...",
+   "PT20487|HB      |0158...",
+   false
+  ],
+  "forge": [
+   "PT20481|HB      |0131...",
+   "PT20481|HB      |0050...",
+   true
+  ],
+  "recompute": true,
+  "total": 5215
+ },
+ "image": {
+  "Original": [
+   5.9131,
+   0.9439,
+   Infinity
+  ],
+  "Shift +97": [
+   5.9131,
+   0.9441,
+   7.6
+  ],
+  "Permutation": [
+   5.9131,
+   -0.0007,
+   9.54
+  ]
+ },
+ "stego": {
+  "msg": "REPORT PT20481: LOWER LOBE OPACITY, REVIEW IN 48H",
+  "bits": 408,
+  "capacity": 8190,
+  "psnr": 73.03,
+  "p": {
+   "Clean": [
+    0.0,
+    0.1722
+   ],
+   "Short report": [
+    0.0,
+    0.0143
+   ],
+   "Fully embedded": [
+    0.9992,
+    0.7001
+   ]
+  },
+  "jpeg": {
+   "95": [
+    46.8,
+    false
+   ],
+   "75": [
+    50.7,
+    false
+   ],
+   "50": [
+    40.9,
+    false
+   ]
+  },
+  "text_msg": "ICU BED 4",
+  "text_capacity": 263,
+  "text_normalised": false
+ },
+ "access": [
+  [
+   "Cardiologist",
+   "read",
+   "cardiac notes",
+   "No",
+   "ALLOW",
+   "subject dominates object"
+  ],
+  [
+   "Cardiologist",
+   "read",
+   "psychiatry notes",
+   "No",
+   "DENY",
+   "no read up (level or compartment)"
+  ],
+  [
+   "Nurse",
+   "read",
+   "ward chart",
+   "No",
+   "ALLOW",
+   "subject dominates object"
+  ],
+  [
+   "Nurse",
+   "read",
+   "cardiac notes",
+   "No",
+   "DENY",
+   "no read up (level or compartment)"
+  ],
+  [
+   "Nurse",
+   "write",
+   "cardiac notes",
+   "No",
+   "DENY",
+   "no write down (*-property)"
+  ],
+  [
+   "Cardiologist",
+   "write",
+   "ward chart",
+   "No",
+   "DENY",
+   "no write down (*-property)"
+  ],
+  [
+   "LabTech",
+   "read",
+   "lab values",
+   "No",
+   "ALLOW",
+   "subject dominates object"
+  ],
+  [
+   "LabTech",
+   "read",
+   "HIV result",
+   "No",
+   "DENY",
+   "no read up (level or compartment)"
+  ],
+  [
+   "Billing",
+   "read",
+   "invoice",
+   "No",
+   "ALLOW",
+   "subject dominates object"
+  ],
+  [
+   "Billing",
+   "read",
+   "ward chart",
+   "No",
+   "DENY",
+   "no read up (level or compartment)"
+  ],
+  [
+   "Patient",
+   "read",
+   "health leaflet",
+   "No",
+   "ALLOW",
+   "subject dominates object"
+  ],
+  [
+   "Director",
+   "read",
+   "HIV result",
+   "No",
+   "ALLOW",
+   "subject dominates object"
+  ],
+  [
+   "Director",
+   "write",
+   "invoice",
+   "No",
+   "DENY",
+   "no write down (*-property)"
+  ],
+  [
+   "Director",
+   "declassify",
+   "cardiac notes",
+   "No",
+   "ALLOW (trusted subject)",
+   "logged, identifiers removed first"
+  ],
+  [
+   "Cardiologist",
+   "declassify",
+   "cardiac notes",
+   "No",
+   "DENY",
+   "only the Director may declassify, with a reason"
+  ],
+  [
+   "Nurse",
+   "read",
+   "cardiac notes",
+   "Yes",
+   "ALLOW (break-glass)",
+   "temporary, logged, reviewed within 24 h"
+  ],
+  [
+   "Billing",
+   "read",
+   "psychiatry notes",
+   "Yes",
+   "DENY",
+   "no read up (level or compartment)"
+  ]
+ ]
+}
