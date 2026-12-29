@@ -1,0 +1,7 @@
+#  Attack                          Type     L  I  Score
+1  Modification of prescriptions   Active   4  5  20
+2  Eavesdropping                   Passive  5  4  20
+3  Masquerade as a doctor          Active   3  5  15
+4  Replay of old orders            Active   3  4  12
+5  Denial of service               Active   3  4  12
+6  Traffic analysis                Passive  3  2  6

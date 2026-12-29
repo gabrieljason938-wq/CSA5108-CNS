@@ -1,0 +1,13 @@
+test_blp (tests.test_all.Tests.test_blp) ... ok
+test_break_glass_needs_reason (tests.test_all.Tests.test_break_glass_needs_reason) ... ok
+test_risk_order (tests.test_all.Tests.test_risk_order) ... ok
+test_roundtrip (tests.test_all.Tests.test_roundtrip) ... ok
+test_tamper_without_key (tests.test_all.Tests.test_tamper_without_key) ... ok
+test_attacks (tests.test_tasks4_6.Tests.test_attacks) ... ok
+test_hill_inverse (tests.test_tasks4_6.Tests.test_hill_inverse) ... ok
+test_roundtrips (tests.test_tasks4_6.Tests.test_roundtrips) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.012s
+
+OK

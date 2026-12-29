@@ -1,0 +1,13 @@
+R1  Director     read   PsychNote         ALLOW simple security: subject dominates object
+R2  Cardiologist read   CardioDiagnosis   ALLOW simple security: subject dominates object
+R3  Nurse        read   CardioDiagnosis   DENY  simple security: subject does not dominate object
+R4  Billing      read   LabResult         DENY  simple security: subject does not dominate object
+R5  Cardiologist append BillingFile       DENY  *-property: object does not dominate subject
+R6  LabTech      append LabResult         ALLOW *-property: object dominates subject
+R7  LabTech      read   ClinicNotice      ALLOW simple security: subject dominates object
+R8  Psychiatrist read   CardioDiagnosis   DENY  simple security: subject does not dominate object
+R9  Billing      append DischargeSummary  ALLOW *-property: object dominates subject
+R10 Nurse        read   AllergyRecord     DENY  simple security: subject does not dominate object
+R11 Director     append NursingNote       DENY  *-property: object does not dominate subject
+R12 Patient      read   CardioDiagnosis   DENY  simple security: subject does not dominate object
+Break-glass: ALLOW (read only) | audit: [{'who': 'Nurse', 'what': 'AllergyRecord', 'why': 'anaphylaxis, doctor unreachable', 'review': 'pending'}]
